@@ -51,7 +51,7 @@ public class RobotContainer {
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling on release.
     m_driverController.b().whileTrue(m_exampleSubsystem.exampleMethodCommand());
-    m_driverController.trigger().whileTrue(m_antigravityThrusters.ActivateThrusters());
+    m_driverController.leftTrigger().whileTrue(m_antigravityThrusters.ActivateThrusters());
   }
 
   /**
