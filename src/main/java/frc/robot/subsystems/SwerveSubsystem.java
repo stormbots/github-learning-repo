@@ -37,7 +37,7 @@ public class SwerveSubsystem extends SubsystemBase {
   }
 
   public Command robotBackflipMethod() {
-    return Commands.none().withName("Robot Backfliping in 5 Seconds...");
+    return Commands.none().withName("Robot Backflipping in 5 Seconds...");
   }
 
   @Override
