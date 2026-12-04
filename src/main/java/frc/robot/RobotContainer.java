@@ -4,16 +4,17 @@
 
 package frc.robot;
 
-import frc.robot.Constants.OperatorConstants;
-import frc.robot.commands.Autos;
-import frc.robot.commands.ExampleCommand;
-import frc.robot.subsystems.SwerveSubsystem;
-import frc.robot.subsystems.AntigravityThrusters;
-import frc.robot.subsystems.ExampleSubsystem;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import edu.wpi.first.wpilibj2.command.button.Trigger;
+import frc.robot.Constants.OperatorConstants;
+import frc.robot.commands.Autos;
+import frc.robot.commands.ExampleCommand;
+import frc.robot.subsystems.AntigravityThrusters;
+import frc.robot.subsystems.Doohickey;
+import frc.robot.subsystems.ExampleSubsystem;
+import frc.robot.subsystems.SwerveSubsystem;
 
 /**
  * This class is where the bulk of the robot should be declared. Since Command-based is a
@@ -24,6 +25,7 @@ import edu.wpi.first.wpilibj2.command.button.Trigger;
 public class RobotContainer {
   // The robot's subsystems and commands are defined here...
   private final ExampleSubsystem m_exampleSubsystem = new ExampleSubsystem();
+  private final Doohickey doohickey = new Doohickey();
   private final SwerveSubsystem m_swerveSubsystem = new SwerveSubsystem();
   private final AntigravityThrusters m_antigravityThrusters = new AntigravityThrusters();
 
@@ -56,7 +58,7 @@ public class RobotContainer {
     m_driverController.b().whileTrue(m_exampleSubsystem.exampleMethodCommand());
 
     m_driverController.a().whileFalse(m_swerveSubsystem.robotBackflipMethod());
-    m_driverController.trigger().whileTrue(m_antigravityThrusters.ActivateThrusters());
+    m_driverController.leftTrigger().whileTrue(m_antigravityThrusters.ActivateThrusters());
   }
 
   /**
