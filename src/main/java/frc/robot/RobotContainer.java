@@ -25,7 +25,7 @@ import frc.robot.subsystems.SwerveSubsystem;
  */
 public class RobotContainer {
   // The robot's subsystems and commands are defined here...
-  private final ExampleSubsystem m_exampleSubsystem = new ExampleSubsystem();
+  private final NegativeFeedbackLoop m_exampleSubsystem = new NegativeFeedbackLoop();
   private final Doohickey doohickey = new Doohickey();
   private final SwerveSubsystem m_swerveSubsystem = new SwerveSubsystem();
   private final AntigravityThrusters m_antigravityThrusters = new AntigravityThrusters();
@@ -57,7 +57,7 @@ public class RobotContainer {
 
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling on release.
-    m_driverController.b().whileTrue(m_exampleSubsystem.exampleMethodCommand());
+    m_driverController.b().whileTrue(m_exampleSubsystem.shiver());
 
     m_driverController.a().whileFalse(m_swerveSubsystem.robotBackflipMethod());
     m_driverController.leftTrigger().whileTrue(m_antigravityThrusters.ActivateThrusters());
