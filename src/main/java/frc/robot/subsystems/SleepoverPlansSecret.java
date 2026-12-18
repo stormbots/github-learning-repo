@@ -20,6 +20,13 @@ public class SleepoverPlansSecret extends SubsystemBase {
     });
   }
 
+  public Command StayUpUntil11pmPacificTime() {
+    return runOnce(
+    () -> {
+      // Runnable cmds go here...
+    });
+  }
+
   @Override
   public void periodic() {
     // This method will be called once per scheduler run
