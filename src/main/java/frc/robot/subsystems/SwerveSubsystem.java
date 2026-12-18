@@ -36,6 +36,10 @@ public class SwerveSubsystem extends SubsystemBase {
     return false;
   }
 
+  public boolean jettHasCompletedSecondTask() {
+    return true;
+  }
+
   public Command robotBackflipMethod() {
     return Commands.none().withName("Robot Backflipping in 5 Seconds...");
   }
