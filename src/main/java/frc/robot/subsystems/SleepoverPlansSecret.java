@@ -7,9 +7,9 @@ package frc.robot.subsystems;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 
-public class SuperSecretAwesomeTreehouseSleepoverPlansAt11pmPacificTime extends SubsystemBase {
-  /** Creates a new SuperSecretAwesomeTreehouseSleepoverPlansAt11pmPacificTime. */
-  public SuperSecretAwesomeTreehouseSleepoverPlansAt11pmPacificTime() {
+public class SleepoverPlansSecret extends SubsystemBase {
+  /** Creates a new SleepoverPlansSecret. */
+  public SleepoverPlansSecret() {
     // Code goes here...
   }
 

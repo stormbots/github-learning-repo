@@ -14,6 +14,7 @@ import frc.robot.commands.ExampleCommand;
 import frc.robot.subsystems.AntigravityThrusters;
 import frc.robot.subsystems.Doohickey;
 import frc.robot.subsystems.ExampleSubsystem;
+import frc.robot.subsystems.SleepoverPlansSecret;
 import frc.robot.subsystems.SwerveSubsystem;
 
 /**
@@ -28,6 +29,7 @@ public class RobotContainer {
   private final Doohickey doohickey = new Doohickey();
   private final SwerveSubsystem m_swerveSubsystem = new SwerveSubsystem();
   private final AntigravityThrusters m_antigravityThrusters = new AntigravityThrusters();
+  private final SleepoverPlansSecret m_sleepoverPlansSecret = new SleepoverPlansSecret();
 
   // Replace with CommandPS4Controller or CommandJoystick if needed
   private final CommandXboxController m_driverController =
